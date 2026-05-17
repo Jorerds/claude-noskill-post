@@ -1,0 +1,88 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "username": "admin",
+      "email": "admin@example.com",
+      "password": "$2a$10$xyz",
+      "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=admin",
+      "createdAt": "2026-05-10T00:00:00Z",
+      "role": "admin"
+    }
+  ],
+  "categories": [
+    {
+      "id": "1",
+      "name": "技术交流",
+      "description": "分享技术心得，讨论编程问题",
+      "icon": "code",
+      "color": "#3B82F6"
+    },
+    {
+      "id": "2",
+      "name": "问答求助",
+      "description": "有问题？在这里提问",
+      "icon": "help",
+      "color": "#10B981"
+    },
+    {
+      "id": "3",
+      "name": "分享创造",
+      "description": "展示你的项目和作品",
+      "icon": "star",
+      "color": "#F59E0B"
+    },
+    {
+      "id": "4",
+      "name": "灌水闲聊",
+      "description": "轻松聊天，认识新朋友",
+      "icon": "chat",
+      "color": "#EC4899"
+    }
+  ],
+  "posts": [
+    {
+      "id": "1",
+      "title": "欢迎来到本论坛！",
+      "content": "这是第一个帖子，欢迎大家在这里交流讨论。请遵守社区规则，友好发言。",
+      "authorId": "1",
+      "categoryId": "1",
+      "tags": [
+        "公告",
+        "新手指南"
+      ],
+      "views": 100,
+      "likes": 5,
+      "createdAt": "2026-05-10T00:00:00Z",
+      "updatedAt": "2026-05-10T00:00:00Z"
+    },
+    {
+      "id": "2",
+      "title": "React Hooks 最佳实践分享",
+      "content": "在使用 React Hooks 的过程中，我总结了一些最佳实践，想和大家分享一下...",
+      "authorId": "1",
+      "categoryId": "1",
+      "tags": [
+        "React",
+        "Hooks",
+        "JavaScript"
+      ],
+      "views": 54,
+      "likes": 3,
+      "createdAt": "2026-05-10T01:00:00Z",
+      "updatedAt": "2026-05-10T01:00:00Z"
+    }
+  ],
+  "comments": [
+    {
+      "id": "1",
+      "postId": "1",
+      "authorId": "1",
+      "content": "希望大家在这里玩得开心！",
+      "likes": 2,
+      "createdAt": "2026-05-10T00:30:00Z"
+    }
+  ],
+  "favorites": [],
+  "likes": []
+}

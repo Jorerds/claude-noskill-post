@@ -1,0 +1,10 @@
+{
+  "name": "forum-server",
+  "version": "1.0.0",
+  "scripts": {
+    "server": "json-server db.json --port 3000 --watch --routes routes.json"
+  },
+  "dependencies": {
+    "json-server": "^0.17.4"
+  }
+}
